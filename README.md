@@ -7,7 +7,7 @@ This project analyzes the factors affecting medical insurance costs (such as age
 
 ## Tools & Libraries
 - Python
-- Jupyter Notebook (Healthcare_Cost_Prediction.ipynb)
+- Jupyter Notebook (Healthcare_Cost_Prediction(2).ipynb)
 - NumPy, Pandas
 - Matplotlib / Seaborn (for data visualization)
 - Scikit-learn (LinearRegression, RandomForestRegressor)
